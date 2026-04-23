@@ -1,0 +1,29 @@
+.shards-panel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 20px;
+  }
+  
+  .shard-box {
+    background-color: #3e6481;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 8px;
+    text-align: center;
+    width: 200px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  @media (max-width: 600px) {
+    .shards-panel {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .shard-box {
+      width: 80%;
+    }
+  }
+  

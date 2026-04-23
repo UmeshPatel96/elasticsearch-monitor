@@ -1,0 +1,73 @@
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #a8c0e078; 
+}
+
+.dashboard-header {
+  font-size: 1.5rem;
+  font-weight: bold;
+  transform: scale(0.2);
+  opacity: 0;
+  animation: explodeIn 1.5s ease-out forwards;
+  margin: 0; /* Remove default margin */
+}
+.logout-color {
+  background-color: #e53935; /* red */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.logout-color:hover {
+  background-color: #c62828;
+}
+
+@keyframes explodeIn {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.dashboard-logo {
+  gap: 10px;
+  height: 40px;              
+  width: auto;                
+  object-fit: contain;        
+  border-radius: 8px;        
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+.logo-title-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.swagger-header {
+  background-color: #1976d2;
+  color: #ffffff;
+  border: none;
+  padding: 7px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.swagger-headline:hover {
+  background-color: #0d47a1; 
+  transform: scale(1.05);
+}
+.swagger-header:active {
+  transform: scale(0.98);
+}

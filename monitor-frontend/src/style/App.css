@@ -1,0 +1,276 @@
+.dashboard-container {
+  background-color: #f9f9f9;
+}
+.stats {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.stat-card {
+  flex: 1 1 22%;
+  min-width: 120px;
+  background: #99c2e680;
+  border: 1px solid #dce6f0;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 1rem 0 0.5rem 0;
+  color: #2a4762;
+}
+
+.stat-label {
+  background-color: #3e6481;
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.stat-card:hover {
+  background-color: #99c2e6;
+  border-color: #99c2e6;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.tables-wrapper {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.table-card {
+  flex: 1;
+  min-width: 0;
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+  margin-bottom: 20px;
+}
+
+.table-responsive {
+  margin-top: 20px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  min-width: unset;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.table th {
+  background-color: #f0f0f0;
+  text-align: left;
+}
+
+@media (max-width: 480px) {
+  .stats {
+    flex-direction: column; 
+  }
+
+  .dashboard-container {
+    padding: 10px;
+    margin: 8px;
+  }
+
+  .stat-card {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+
+  .table {
+    font-size: 0.8rem;
+    min-width: 320px; 
+  }
+
+  .table th,
+  .table td {
+    padding: 0.4rem;
+  }
+  
+  .tables-wrapper {
+    flex-direction: column; 
+  }
+
+  .table-card {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats {
+    flex-direction: column;
+  }
+
+  .dashboard-container {
+    padding: 15px;
+    margin: 10px;
+  }
+
+  .stat-card {
+    font-size: 1rem;
+    padding: 0.75rem;
+  }
+
+  .table {
+    min-width: 600px;
+    font-size: 0.9rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.6rem;
+  }
+  
+  .tables-wrapper {
+    flex-direction: column;
+  }
+
+  .table-card {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .stat-card {
+    font-size: 1.1rem;
+    padding: 1rem;
+  }
+
+  .table {
+    font-size: 1rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.7rem 1rem;
+  }
+
+  .tables-wrapper {
+    flex-wrap: wrap;
+  }
+
+  .table-card {
+    width: 48%;
+  }
+}
+
+@media (min-width: 1025px) {
+  .tables-wrapper {
+    flex-wrap: nowrap;
+  }
+
+  .table-card {
+    width: 48%;
+  }
+
+  .stat-card {
+    font-size: 1.2rem;
+    padding: 1.25rem;
+  }
+
+  .table {
+    font-size: 1rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.75rem 1rem;
+  }
+}
+.skeleton-panel,
+.skeleton-table {
+  background-color: #e0e0e0;
+  border-radius: 8px;
+  margin: 20px auto;
+  animation: pulse 1.5s infinite;
+}
+
+.skeleton-panel {
+  height: 150px;
+  width: 90%;
+}
+
+.skeleton-table {
+  height: 300px;
+  width: 95%;
+}
+
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.error-page {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+  background-color: #1c2250;
+}
+
+.error-box {
+  text-align: center;
+  background: #c6dbeb;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.error-box h1 {
+  color: #d32f2f;
+  margin-bottom: 16px;
+}
+
+.error-box p {
+  color: #444;
+  margin-bottom: 24px;
+}
+
+.error-box button {
+  padding: 10px 20px;
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.error-box button:hover {
+  background-color: #b71c1c;
+}

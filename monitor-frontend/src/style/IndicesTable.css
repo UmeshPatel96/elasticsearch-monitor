@@ -1,0 +1,130 @@
+.indices-table-wrapper {
+    overflow-x: auto;
+    margin-top: 1rem;
+  }
+  
+  .indices-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  
+  .indices-table th,
+  .indices-table td {
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    text-align: left;
+  }
+  
+  .indices-table th {
+    background-color: #f3f3f3;
+  }
+  
+  .health-green {
+    color: green;
+    font-weight: bold;
+  }
+  .health-yellow {
+    color: orange;
+    font-weight: bold;
+  }
+  .health-red {
+    color: red;
+    font-weight: bold;
+  }
+
+  .card-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+  }
+  
+  /* Tablet (≤ 768px) */
+  @media (max-width: 768px) {
+    .title {
+      font-size: 18px !important;
+    }
+    .indices-table {
+      font-size: 0.8rem;
+    }
+  
+    .indices-table th,
+    .indices-table td {
+      padding: 6px 8px;
+    }
+  }
+  
+  /* Mobile (≤ 480px) */
+  @media (max-width: 480px) {
+    .title {
+      font-size: 15px !important;
+    }
+    .indices-table {
+      font-size: 0.75rem;
+    }
+  
+    .indices-table th,
+    .indices-table td {
+      padding: 5px 6px;
+    }
+  
+    .indices-table-wrapper {
+      overflow-x: scroll;
+    }
+  }
+  .pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+    gap: 10px;
+  }
+  .title {
+    font-size: 20px !important;
+  }
+  @media (min-width: 1200px) {
+    .title {
+      font-size: 20px !important;
+    }
+}
+
+@media (max-width: 1100px ) {
+  .card-container{
+    align-items: normal !important;
+    flex-direction: column;
+    
+  }
+
+  .title{
+    margin-bottom: 5px !important;
+  }
+
+  .search-input{
+    width: 100%
+  }
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  margin-top : "1px";
+  padding-right: 24px;
+}
+
+.clear-icon {
+  position: absolute;
+  right: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #888;
+  user-select: none;
+}
+
+.clear-icon:hover {
+  color: #333;
+}
